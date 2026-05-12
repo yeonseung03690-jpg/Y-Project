@@ -2,7 +2,7 @@
   "name": "오늘의 성취",
   "short_name": "성취",
   "description": "해야 할 일이 아닌, 해낸 일을 기록하는 성취 트래커",
-  "start_url": "./achievements.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f7f6f2",
