@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="114" fill="#5c6ac4"/>
+  <rect width="512" height="512" rx="114" fill="url(#g)"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8ee8"/>
+      <stop offset="100%" stop-color="#4a56b0"/>
+    </linearGradient>
+  </defs>
+  <!-- ✦ sparkle / achievement star -->
+  <path d="M256 120 L272 236 L388 256 L272 276 L256 392 L240 276 L124 256 L240 236 Z"
+        fill="white" opacity="0.95"/>
+  <!-- small dots -->
+  <circle cx="168" cy="168" r="14" fill="white" opacity="0.5"/>
+  <circle cx="344" cy="168" r="10" fill="white" opacity="0.4"/>
+  <circle cx="344" cy="344" r="14" fill="white" opacity="0.5"/>
+  <circle cx="168" cy="344" r="10" fill="white" opacity="0.4"/>
+</svg>
